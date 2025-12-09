@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="fundo">
+        
+        <header class="inicio">
+            <h1>Piggy-cuisine</h1>
+            <p>Quadro de tarefas</p>
+            <div >
+                <button id="btnAdicionar">Adicionar tarefa</button>
+                <button id="btnLimpar">Limpar Tarefas</button>
+            </div>
+        </header>
+
+        
+        <section class="borda">
+            <div id="colunaAfazer" class="coluna">
+                <div class="quadro1">
+                    A fazer
+                    <div id="contadorAfazer">0</div>
+                </div>
+                <div class="outro" id="tarefasAfazer"></div>
+            </div>
+
+            <div id="colunaProgresso" class="coluna">
+                <div class="quadro1">
+                    Em progresso
+                    <div id="contadorProgresso">0</div>
+                </div>
+                <div class="outro" id="tarefasProgresso"></div>
+            </div>
+
+            <div id="colunaConcluido" class="coluna">
+                <div class="quadro1">
+                    Concluído
+                    <div id="contadorConcluido">0</div>
+                </div>
+                <div class="outro" id="tarefasConcluido"></div>
+            </div>
+        </section>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

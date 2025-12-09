@@ -1,0 +1,75 @@
+.entrada {
+    height: 100vh;
+    background: url("img/logo-restaurante-18.webp") no-repeat center/cover;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    color: black;
+}
+.botao
+
+
+    {
+        background: black;
+    display: inline-block;
+    padding: 12px 25px;
+    background: black;
+    color:rgb(209, 54, 54);
+    font-size: 18px;
+    border-radius: 6px;
+    text-decoration: rgb(133, 29, 29);
+    transition: 0.5s;
+    }
+   
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.fundo {
+    padding: 20px;
+}
+
+.inicio {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.borda {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.coluna {
+    background-color: #fff;
+    padding: 10px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.quadro1 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.outro {
+    min-height: 100px;
+}
+
+.tarefa {
+    background-color: #ffd700;
+    margin: 5px 0;
+    padding: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
